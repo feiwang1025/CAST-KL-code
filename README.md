@@ -84,7 +84,7 @@ See [docs/algorithm.md](docs/algorithm.md) for a more detailed implementation ma
 
 ## Citation
 
-Fei Wang, Le Li, and Pasi Fränti. 2026. Constraint-Aligned Subspace Transformation for Scalable Kernel Metric Learning in Clustering. In *Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '26), August 09--13, 2026, Jeju Island, Republic of Korea*. ACM, New York, NY, USA, 12 pages. https://doi.org/10.1145/3770855.3818171
+Fei Wang, Le Li, and Pasi Fränti. 2026. Constraint-Aligned Subspace Transformation for Scalable Kernel Metric Learning in Clustering. In *Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '26), August 09--13, 2026, Jeju Island, Republic of Korea*. ACM, New York, NY, USA. https://doi.org/10.1145/3770855.3818171
 
 The code is released under the MIT License.
 
