@@ -1,0 +1,12 @@
+{
+  "dataset": "iris",
+  "normalize": "standard",
+  "n_clusters": 3,
+  "proportion": 0.1,
+  "constraint_type": "means",
+  "gamma": null,
+  "max_iter": 100,
+  "random_state": 42,
+  "soft_margin_C": null,
+  "active_r": null
+}

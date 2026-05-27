@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cast-lp-clustering"
+version = "0.1.0"
+description = "Semi-supervised CAST-LP kernel clustering research code"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
